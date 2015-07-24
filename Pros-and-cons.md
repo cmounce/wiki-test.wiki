@@ -6,6 +6,6 @@
 
 ## Cons
 - Image support is still worse than MediaWiki's.
-- Renaming still doesn't work.
+- Renaming is still worse than MediaWiki's.
 - No search.
 - Everything appears in sidebar
