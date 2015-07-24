@@ -1,0 +1,3 @@
+Here's a test of using the MediaWiki edit mode.
+
+Does this link go to the [[index]]?
